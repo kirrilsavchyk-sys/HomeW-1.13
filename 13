@@ -1,0 +1,19 @@
+#include <iostream>
+#include <cmath>
+#include <iomanip>
+
+using namespace std;
+
+int main() {
+    double x;
+    cout << "Vvedit chislo: ";
+    cin >> x;
+
+    double res = log10(x);
+
+    // Встановлюємо фіксовану крапку та 3 знаки після неї
+    cout << fixed << setprecision(3);
+    cout << "Desyatkoviy logarifm: " << res << endl;
+
+    return 0;
+}
